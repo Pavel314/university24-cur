@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=61.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tg_analyzer"
+version = "0.1.0"
+description = "A web platform for analyzing Telegram channels with data visualization"
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    #Configuration
+    "python-dotenv>=1.2.0",
+
+    #==BACKEND==
+    #Telegram
+    "cryptg>=0.6.0",
+    "telethon>=1.46.0",
+    "fastapi[standard]>=0.115.0",
+    
+    #Database
+    "sqlalchemy[asyncio]>=2.1.0,<3.0.0",
+    "asyncpg>=0.32.0",
+    "sqlalchemy-utils>=0.42.0",
+    "psycopg[binary]>=3.2.0",
+
+    #Text Analysis (NLP)
+    "pymorphy3>=2.0.6",
+    "emoji>=2.14.0",
+
+    #==FRONTEND==
+    #Visualization
+    "streamlit>=1.60.0",
+    "plotly>=6.0.0",
+    #HTTP Client
+    "requests>=2.32.2",
+]
+
+#pip install -e ".[dev]"
+[project.optional-dependencies]
+dev = [
+    "qrcode>=8.0",
+]
+
+
+[project.urls]
+homepage = "https://github.com/Pavel314/university24-cur/t7_modern_platforms/tg_analyzer"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

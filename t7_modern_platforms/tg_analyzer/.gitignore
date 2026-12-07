@@ -1,0 +1,22 @@
+*
+#Explicitly ignore secrets and private files, just to remember
+.env
+private/
+
+!README.md
+!.gitattributes
+
+!.gitignore
+!pyproject.toml
+!.env.example
+
+!src/
+!src/**
+__pycache__/
+*.egg-info/
+
+!assets/
+!assets/**
+
+!/config.toml
+!/sandbox.py

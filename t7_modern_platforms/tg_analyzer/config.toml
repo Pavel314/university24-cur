@@ -1,0 +1,24 @@
+[app]
+api_base_url = "http://127.0.0.1:8000"
+
+[tg]
+session_path = "private/tg_analyzer_session"
+
+[db]
+host = "localhost"
+port = 5432
+name = "tg_analyzer_db"
+
+[sync]
+updated_ttl = "1h"
+viewed_ttl = "50d"
+hot_count = 100
+cold_count = 1900
+max_channels = 5000
+
+[dev.sync]
+updated_ttl = "1m"
+last_viewed_ttl = "30d"
+hot_count = 10
+cold_count = 90
+max_channels = 5000
